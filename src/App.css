@@ -1,0 +1,192 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f7f5f0;
+  color: #2b2b2b;
+  font-family: system-ui, sans-serif;
+}
+
+.app {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+nav,
+.toolbar,
+.actions,
+.row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.toolbar,
+.actions {
+  margin: 16px 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.primary,
+nav .active {
+  background: #3f7d4e;
+  border-color: #3f7d4e;
+  color: #fff;
+}
+
+.danger {
+  color: #b3261e;
+  border-color: #b3261e;
+}
+
+.error {
+  color: #b3261e;
+}
+
+.cards,
+.week {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 12px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px;
+  text-align: left;
+}
+
+.week section {
+  background: #fff;
+  border-radius: 8px;
+  padding: 0 12px 12px;
+}
+
+.meal {
+  margin-bottom: 12px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.servings {
+  max-width: 200px;
+}
+
+.row {
+  margin-bottom: 8px;
+}
+
+.row input,
+.row textarea {
+  flex: 1;
+  min-width: 0;
+}
+
+.row .short {
+  flex: 0 0 90px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+a {
+  color: #2f6340;
+}
+
+.button {
+  display: inline-block;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+  color: #2b2b2b;
+  text-decoration: none;
+}
+
+.button.primary,
+nav .button.active {
+  background: #3f7d4e;
+  border-color: #3f7d4e;
+  color: #fff;
+}
+
+.card {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+  color: #2b2b2b;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 3px solid #d98c00;
+  outline-offset: 2px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 8px;
+  min-width: 0;
+}
+
+form .row {
+  align-items: flex-start;
+}
+
+.row .field {
+  flex: 1 1 120px;
+}
+
+.row > button {
+  margin-top: 24px;
+}
+
+fieldset {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+input,
+select,
+textarea {
+  max-width: 100%;
+}
+
+.card strong,
+h2 {
+  overflow-wrap: anywhere;
+}
